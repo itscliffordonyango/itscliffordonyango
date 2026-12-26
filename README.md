@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Clifford Onyango
 
-### Backend Developer • Cybersecurity Enthusiast • OSINT Explorer
+### Backend Developer • AI Enginneer • Data Analyst
 
 I'm a Computer Science student passionate about building secure, scalable backend systems and exploring cybersecurity.
 
@@ -9,6 +9,8 @@ My interests revolve around:
 - 🔐 Cyber Security
 - 🌍 Open Source Intelligence (OSINT)
 - ⚙️ Backend Engineering
+- 📊 Data Science
+- 🧠 Machine Learning
 - ☁️ Cloud Computing
 - 🗄️ Database Design
 - 🐧 Linux
